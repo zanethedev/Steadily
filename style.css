@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #252525;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #9c9a9a;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input:not([type="checkbox"]) {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+#days {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #dadcdb;
+    cursor: pointer;
+}
+
+#goalsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.goalCard {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 200px;
+}
+
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendarDayHeading {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.calendarDay {
+    min-height: 100px;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.calendarDay p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.emptyCell {
+    background: transparent;
+}
