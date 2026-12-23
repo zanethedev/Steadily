@@ -3,6 +3,14 @@ const goalForm = document.getElementById("goalForm");
 
 let goals = [];
 
+const goalColors = [
+    "#f9bfbf",
+    "#eef6b1",
+    "#bef8ba",
+    "#9ae2f6",
+    "#b28ef5" 
+]
+
 goalForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
@@ -28,7 +36,8 @@ goalForm.addEventListener("submit", function(event) {
         totalHours: totalHours,
         sessionLength: sessionLength,
         startDate: startDate,
-        workingDays: workingDays
+        workingDays: workingDays,
+        color: goalColors[goals.length % goalColors.length]
     };
 
     newGoal.schedule = generateSchedule(newGoal);
@@ -54,6 +63,7 @@ function displayGoals() {
         `;
 
         goalCard.classList.add("goalCard");
+        goalCard.style.backgroundColor = goal.color;
 
         const deleteButt = document.createElement("button");
         deleteButt.textContent = "Delete";
@@ -136,6 +146,11 @@ function  displayCalendar() {
                 if(session.date === dateString) {
                     const sessionText = document.createElement("p");
                     sessionText.textContent = goal.name + " (" + session.duration + "min)";
+
+                    sessionText.style.backgroundColor = goal.color;
+                    sessionText.style.padding = "5px"
+                    sessionText.style.borderRadius = "5px"
+
                     dayCell.appendChild(sessionText);
                 }
             });
