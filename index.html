@@ -18,16 +18,25 @@
                     <input type="text" id ="goalName" required>
 
                     <label for="totalHours">Total hours needed for completion:</label>
-                    <input type="number" id ="totalHours" min="0.01" step="any" required>
+                    <input type="number" id ="totalHours" min="1" step="1" value="0" required>
 
-                    <label for="sessionLength">How much time will you work daily? (minutes):</label>
-                    <input type="number" id ="sessionLength" min="1" required>
+                    <label for="sessionLength">How much time will you work each day?:</label>
+                    <select id="sessionLength" required> 
+                        <option value="15">15 Minutes</option>
+                        <option value="30">30 Minutes</option>
+                        <option value="60">1 hour</option>
+                    </select>
 
                     <label for="startDate">When will you begin working?:</label>
                     <input type="date" id ="startDate" required>
 
                     <br>
                     <p>What days will you work?</p>
+                    <div id="dayPresets">
+                        <button type="button" data-days="everyday">Everyday</button>
+                        <button type="button" data-days="weekdays">Weekdays</button>
+                        <button type="button" data-days="weekends">Weekends</button>
+                    </div>
                     <div id="days">
                         <label><input type="checkbox" value="0">Sun</label>
                         <label><input type="checkbox" value="1">Mon</label>

@@ -1,5 +1,7 @@
+//thing for later: /when the tab is smushed way to far the clander gets ALLL types of messed up  fix that bru when there is a goal
 
 const goalForm = document.getElementById("goalForm");
+const presetButt = document.querySelectorAll("#dayPresets button")
 
 let goals = JSON.parse(localStorage.getItem("goals")) || []; //if nothing is saved nothing brekas
  
@@ -11,7 +13,21 @@ const goalColors = [
     "#ddcaff" 
 ]
 
-//when the tab is smushed way to far the clander gets ALLL types of messed up  fix that bru when there is a goal
+presetButt.forEach(function (button) {
+    button.addEventListener("click", function () {
+        const preset = button.dataset.days;
+        const selectedDays = {
+            weekdays: [1,2,3,4,5],
+            weekends: [0,6],
+            everyday: [0,1,2,3,4,5,6]
+        };
+
+        const checkboxes = document.querySelectorAll("#days input");
+        checkboxes.forEach(function (checkbox) {
+            checkbox.checked = selectedDays[preset].includes(Number(checkbox.value));
+        });
+    });
+});
 
 goalForm.addEventListener("submit", function(event) {
     event.preventDefault();

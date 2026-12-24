@@ -77,6 +77,25 @@ input:not([type="checkbox"]):focus {
     box-shadow: 0 0 0 3px #999;
 }
 
+select {
+    width: 100%;
+    padding: 13px;
+    border-radius: 5px;
+    border: 1px solid #989898;
+    font-size: 15px;
+    color: #383838;
+    cursor: pointer;
+}
+
+#dayPresets button {
+    font-size: 15px;
+    background: #f7f6f6;
+}
+
+#dayPresets button:hover {
+    background: linear-gradient(#fff, #dddddd);
+}
+
 #days {
     display: flex;
     flex-wrap: wrap;
@@ -131,6 +150,7 @@ button:hover {
     font-size: 20px;
     font-weight: normal;
     padding: 0 0 8px;
+    font-weight: bold;
 }
 
 #calendar {
