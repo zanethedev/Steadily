@@ -4,12 +4,14 @@ const goalForm = document.getElementById("goalForm");
 let goals = [];
 
 const goalColors = [
-    "#f9bfbf",
-    "#eef6b1",
-    "#bef8ba",
-    "#9ae2f6",
-    "#b28ef5" 
+    "#f4d2d2",
+    "#fbffda",
+    "#d8ffd6",
+    "#cdf4ff",
+    "#ddcaff" 
 ]
+
+//when the tab is smushed way to far the clander gets ALLL types of messed up  fix that bru when there is a goal
 
 goalForm.addEventListener("submit", function(event) {
     event.preventDefault();
