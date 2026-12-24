@@ -2,9 +2,6 @@
     box-sizing: border-box;
 }
 
-/* ok genuinly why tf does it look like that, we gotta fix this lil bro */
-/* +++ firebase maybe??  */
-
 body {
     margin: 0;
     min-height: 100vh;
@@ -90,10 +87,12 @@ select {
 #dayPresets button {
     font-size: 15px;
     background: #f7f6f6;
+    background: linear-gradient(#fff, #dddddd);
+    font-weight: 500;
 }
 
 #dayPresets button:hover {
-    background: linear-gradient(#fff, #dddddd);
+    background: linear-gradient(#fff, #cfcfcf);
 }
 
 #days {
