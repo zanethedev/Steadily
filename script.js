@@ -1,7 +1,7 @@
 
 const goalForm = document.getElementById("goalForm");
 
-let goals = JSON.parse(localStorage.getItem("gpoals")) || []; //if nothing is saved nothing brekas
+let goals = JSON.parse(localStorage.getItem("goals")) || []; //if nothing is saved nothing brekas
  
 const goalColors = [
     "#f4d2d2",
