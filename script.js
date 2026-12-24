@@ -1,8 +1,8 @@
 
 const goalForm = document.getElementById("goalForm");
 
-let goals = [];
-
+let goals = JSON.parse(localStorage.getItem("gpoals")) || []; //if nothing is saved nothing brekas
+ 
 const goalColors = [
     "#f4d2d2",
     "#fbffda",
@@ -44,6 +44,7 @@ goalForm.addEventListener("submit", function(event) {
 
     newGoal.schedule = generateSchedule(newGoal);
     goals.push(newGoal);
+    saveGoals();
     displayGoals();
     displayCalendar();
     goalForm.reset();
@@ -71,6 +72,7 @@ function displayGoals() {
         deleteButt.textContent = "Delete";
         deleteButt.addEventListener("click", function() {
             goals.splice(index,1);
+            saveGoals();
             displayGoals();
             displayCalendar();
         });
@@ -161,4 +163,10 @@ function  displayCalendar() {
     }
 }
 
+function saveGoals () {
+    localStorage.setItem("goals",JSON.stringify(goals))
+}
+
+//calander and goals show up when website is opne
+displayGoals();
 displayCalendar();
