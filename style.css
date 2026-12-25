@@ -6,7 +6,8 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 25px;
-    background: linear-gradient(#eeeeee, #c7c7c7);
+    background: linear-gradient(#eeeeee, #b4b4b4);
+    background-attachment: fixed;
     font-family: Arial, Helvetica, sans-serif;
     color: #383838;
 }
@@ -54,11 +55,6 @@ form {
     gap: 13px;
 }
 
-form p {
-    font-size: 17px;
-    margin: 0;
-}
-
 input:not([type="checkbox"]) {
     width: 100%;
     padding: 10px;
@@ -84,6 +80,13 @@ select {
     cursor: pointer;
 }
 
+form p {  /* literally only the text above the checkboxes */
+    font-size: 17px;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
 #dayPresets button {
     font-size: 15px;
     background: #f7f6f6;
@@ -99,6 +102,7 @@ select {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
+    align-self: center;
 }
 
 #days label {
@@ -152,6 +156,7 @@ button:hover {
     font-weight: bold;
 }
 
+/* calander */
 #calendar {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -179,4 +184,10 @@ button:hover {
 .calendarDay p {
     margin: 0 0 8px;
     font-weight: normal;
+}
+
+.today {
+    background: #cfe2ff;
+    border: 2px solid #5374d6;
+    box-shadow: 0 0 5px rgba(83, 114, 214, 0.4);;
 }

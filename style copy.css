@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px;
+    background: linear-gradient(#eeeeee, #b9efff);
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #383838;
+}
+
+header h1 {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    padding: 15px 20px;
+    background: white;
+    border: 2px solid #b4b4b4;
+    border-radius: 8px;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    color: #666565;
+}
+
+/* main layout stuff */
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 13px;
+    margin-bottom: 25px;
+    border: 2px solid #c7c6c6;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+}
+
+section h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0px 0px 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #b4b4b4;
+    color: #6f6966;
+}
+
+/* form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #989898;
+    background: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:not([type="checkbox"]):focus {
+    border-color: #555;
+    box-shadow: 0 0 0 3px #999;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    border-radius: 5px;
+    border: 1px solid #989898;
+    font-size: 15px;
+    color: #383838;
+    cursor: pointer;
+}
+
+form p {  /* literally only the text above the checkboxes */
+    font-size: 17px;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+#dayPresets button {
+    font-size: 15px;
+    background: #f7f6f6;
+    background: linear-gradient(#fff, #dddddd);
+    font-weight: 500;
+}
+
+#dayPresets button:hover {
+    background: linear-gradient(#fff, #cfcfcf);
+}
+
+#days {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-self: center;
+}
+
+#days label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    background: linear-gradient(#fff, #dddddd);
+    border-radius: 8px;
+    border: 1px solid #b0b0b0;
+}
+
+/* buttons */
+button {
+    padding: 10px 15px;
+    border: 1px solid #b0b0b0;
+    border-radius: 8px;
+    background: linear-gradient(#fff, #dddddd);
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.15s ease;
+}
+
+button:hover {
+    background: linear-gradient(#fff, #cfcfcf);
+    transform: translateY(-3px);
+}
+
+/* goals */
+#goalsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.goalCard {
+    min-width: 200px;
+    flex: 1 1 200px;
+    padding: 15px;
+    border: 1px solid #989898;
+    border-radius: 5px;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.08);
+}
+
+.goalCard h3 {
+    border-radius: 10px;
+    min-width: 200px;
+    font-size: 20px;
+    font-weight: normal;
+    padding: 0 0 8px;
+    font-weight: bold;
+}
+
+/* calander */
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 7px;
+}
+
+.calendarDayHeading {
+    text-align: center;
+    font-weight: normal;
+    font-size: 20px;
+    padding: 10px 3px;
+    background: linear-gradient(#fff, #dedede);
+    border: 1px solid #989898;
+    border-radius: 5px;
+}
+
+.calendarDay {
+    min-height: 100px;
+    padding: 10px;
+    background: #f7f6f6;
+    border-radius: 5px;
+    border: 1px solid #989898;
+}
+
+.calendarDay p {
+    margin: 0 0 8px;
+    font-weight: normal;
+}
+
+/* CHANGES MADE HERE */
+.today {
+    background: linear-gradient(145deg, #e0fbff, #a9f0f5);
+    border: 2px solid #45b9d2;
+    box-shadow: 0 0 5px rgba(83, 179, 214, 0.4);;
+}

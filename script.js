@@ -161,6 +161,10 @@ function  displayCalendar() {
             String(currentDate.getMonth() + 1).padStart(2, "0") + "-" +
             String(currentDate.getDate()).padStart(2, "0");
 
+        if(day === today.getDate() && month === today.getMonth() && year === today.getFullYear()) {
+            dayCell.classList.add("today");
+        }
+
         goals.forEach(function(goal){
             goal.schedule.forEach(function(session) {
                 if(session.date === dateString) {
