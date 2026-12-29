@@ -85,7 +85,7 @@ function displayGoals() {
         goalCard.style.backgroundColor = goal.color;
 
         const deleteButt = document.createElement("button");
-        deleteButt.textContent = "Delete";
+        deleteButt.textContent = "💥 Delete";
         deleteButt.addEventListener("click", function() {
             goals.splice(index,1);
             saveGoals();

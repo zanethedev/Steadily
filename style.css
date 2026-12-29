@@ -40,7 +40,7 @@ section {
 }
 
 section h2 {
-    font-size: 25px;
+    font-size: 30px;
     font-weight: normal;
     margin: 0px 0px 18px;
     padding-bottom: 8px;
@@ -55,14 +55,19 @@ form {
     gap: 13px;
 }
 
+form label { /* text above textboxes */
+    font-size: 20px;
+}
+
 input:not([type="checkbox"]) {
     width: 100%;
     padding: 10px;
     border-radius: 5px;
-    border: 1px solid #989898;
+    border: 1px solid #237c9d;
     background: white;
-    font-size: 15px;
+    font-size: 20px;
     outline: none;
+    color: #237c9d;
 }
 
 input:not([type="checkbox"]):focus {
@@ -74,24 +79,23 @@ select {
     width: 100%;
     padding: 13px;
     border-radius: 5px;
-    border: 1px solid #989898;
-    font-size: 15px;
-    color: #383838;
+    border: 1px solid #237c9d;
+    font-size: 20px;
+    color: #237c9d;
     cursor: pointer;
 }
 
 form p {  /* literally only the text above the checkboxes */
-    font-size: 17px;
+    font-size: 25px;
     margin: 0;
     text-align: center;
-    font-weight: bold;
 }
 
 #dayPresets button {
     font-size: 15px;
     background: #f7f6f6;
     background: linear-gradient(white, #9ddbed);
-    font-weight: 500;
+    font-weight: 600;
     color: inherit;
 }
 
@@ -113,13 +117,17 @@ form p {  /* literally only the text above the checkboxes */
     padding: 5px 10px;
     background: linear-gradient(white, #cbecf6);
     border-radius: 8px;
-    border: 1px solid #b0b0b0;
+    border: 1px solid #237c9d;
+}
+
+#days input[type="checkbox"] { /* the fill of the checkboxes */
+    accent-color:  rgb(84, 184, 84);
 }
 
 /* buttons */
 button {
     padding: 10px 15px;
-    border: 1px solid #b0b0b0;
+    border: 1px solid #237c9d;
     border-radius: 8px;
     background: linear-gradient(white, #9ddbed);
     cursor: pointer;
