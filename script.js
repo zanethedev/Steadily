@@ -1,9 +1,10 @@
-//thing for later: /when the tab is smushed way to far the clander gets ALLL types of messed up  fix that bru when there is a goal
+
 
 const goalForm = document.getElementById("goalForm");
 const presetButt = document.querySelectorAll("#dayPresets button")
 
 let goals = JSON.parse(localStorage.getItem("goals")) || []; //if nothing is saved nothing brekas
+let displayedDate = new Date();
  
 const goalColors = [
     "#b8edfa",
@@ -126,8 +127,14 @@ function  displayCalendar() {
     calendar.innerHTML = "";
 
     const today = new Date();
-    const year = today.getFullYear();
-    const month = today.getMonth();
+    const year = displayedDate.getFullYear();
+    const month = displayedDate.getMonth();
+
+    const monthName = document.getElementById("monthName");
+    monthName.textContent = displayedDate.toLocaleDateString("en-CA", { // makes date readable
+        month: "long",
+        year: "numeric",
+    });
 
     const firstDay = new Date(year, month, 1).getDay();
     const daysInMonth = new Date(year, month + 1, 0).getDate();
@@ -182,6 +189,16 @@ function  displayCalendar() {
         calendar.appendChild(dayCell);
     }
 }
+
+document.getElementById("prevMonth").addEventListener("click", function() {
+    displayedDate.setMonth(displayedDate.getMonth() - 1);
+    displayCalendar();
+});
+
+document.getElementById("nextMonth").addEventListener("click", function() {
+    displayedDate.setMonth(displayedDate.getMonth()+1);
+    displayCalendar();
+});
 
 function saveGoals () {
     localStorage.setItem("goals",JSON.stringify(goals))

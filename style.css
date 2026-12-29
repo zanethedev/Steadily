@@ -182,6 +182,16 @@ button:hover {
     border: 1px solid #237c9d;
     border-radius: 5px;
 }
+#calanderNav { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#calanderNav h3 {
+    font-size: 25px;
+    font-style: italic;
+}
 
 .calendarDay {
     min-height: 100px;
