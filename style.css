@@ -6,22 +6,22 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 25px;
-    background: linear-gradient(#eeeeee, #b4b4b4);
+    background: linear-gradient(#eeeeee, #b9efff);
     background-attachment: fixed;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #383838;
+    font-family: Arial, Helvetica;
+    color: rgb(77, 130, 77);
 }
 
 header h1 {
     max-width: 1100px;
     margin: 0 auto 25px;
     padding: 15px 20px;
-    background: white;
-    border: 2px solid #b4b4b4;
+    background: linear-gradient(#eeeeee, #9ddbed);
+    border: 2px solid #237c9d;
     border-radius: 8px;
-    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 0 5px rgba(83, 179, 214, 0.4);
     text-align: center;
-    color: #666565;
+    color: #237c9d;
 }
 
 /* main layout stuff */
@@ -31,12 +31,12 @@ main {
 }
 
 section {
-    background: white;
+    background: rgba(255,255,255,0.72);
     padding: 20px;
     border-radius: 13px;
     margin-bottom: 25px;
-    border: 2px solid #c7c6c6;
-    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+    border: 2px solid #3691b3;
+    box-shadow: 0 0 5px rgba(83, 179, 214, 0.4);
 }
 
 section h2 {
@@ -44,8 +44,8 @@ section h2 {
     font-weight: normal;
     margin: 0px 0px 18px;
     padding-bottom: 8px;
-    border-bottom: 2px solid #b4b4b4;
-    color: #6f6966;
+    border-bottom: 2px solid #7ab27a;
+    color: #618a61;
 }
 
 /* form */
@@ -67,7 +67,7 @@ input:not([type="checkbox"]) {
 
 input:not([type="checkbox"]):focus {
     border-color: #555;
-    box-shadow: 0 0 0 3px #999;
+    box-shadow: 0 0 0 3px #6599c9;
 }
 
 select {
@@ -90,12 +90,13 @@ form p {  /* literally only the text above the checkboxes */
 #dayPresets button {
     font-size: 15px;
     background: #f7f6f6;
-    background: linear-gradient(#fff, #dddddd);
+    background: linear-gradient(white, #9ddbed);
     font-weight: 500;
+    color: inherit;
 }
 
 #dayPresets button:hover {
-    background: linear-gradient(#fff, #cfcfcf);
+    background: linear-gradient(white, #74cfeb);
 }
 
 #days {
@@ -110,7 +111,7 @@ form p {  /* literally only the text above the checkboxes */
     align-items: center;
     gap: 5px;
     padding: 5px 10px;
-    background: linear-gradient(#fff, #dddddd);
+    background: linear-gradient(white, #cbecf6);
     border-radius: 8px;
     border: 1px solid #b0b0b0;
 }
@@ -120,14 +121,15 @@ button {
     padding: 10px 15px;
     border: 1px solid #b0b0b0;
     border-radius: 8px;
-    background: linear-gradient(#fff, #dddddd);
+    background: linear-gradient(white, #9ddbed);
     cursor: pointer;
     font-size: 20px;
     transition: 0.15s ease;
+    color: inherit;
 }
 
 button:hover {
-    background: linear-gradient(#fff, #cfcfcf);
+    background: linear-gradient(white, #74cfeb);
     transform: translateY(-3px);
 }
 
@@ -168,15 +170,15 @@ button:hover {
     font-weight: normal;
     font-size: 20px;
     padding: 10px 3px;
-    background: linear-gradient(#fff, #dedede);
-    border: 1px solid #989898;
+    background: linear-gradient(white, #cbecf6);
+    border: 1px solid #237c9d;
     border-radius: 5px;
 }
 
 .calendarDay {
     min-height: 100px;
     padding: 10px;
-    background: #f7f6f6;
+    background: #f0fcfc;
     border-radius: 5px;
     border: 1px solid #989898;
 }
@@ -187,7 +189,7 @@ button:hover {
 }
 
 .today {
-    background: #cfe2ff;
-    border: 2px solid #5374d6;
-    box-shadow: 0 0 5px rgba(83, 114, 214, 0.4);;
+    background: linear-gradient(145deg, #e0fbff, #a9f0f5);
+    border: 2px solid #45b9d2;
+    box-shadow: 0 0 5px rgba(83, 179, 214, 0.4);;
 }

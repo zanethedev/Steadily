@@ -6,11 +6,11 @@ const presetButt = document.querySelectorAll("#dayPresets button")
 let goals = JSON.parse(localStorage.getItem("goals")) || []; //if nothing is saved nothing brekas
  
 const goalColors = [
-    "#f4d2d2",
-    "#fbffda",
-    "#d8ffd6",
-    "#cdf4ff",
-    "#ddcaff" 
+    "#b8edfa",
+    "#bff2df",
+    "#c9f0c5",
+    "#d4e5ff",
+    "#caffe5" 
 ]
 
 presetButt.forEach(function (button) {

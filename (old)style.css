@@ -6,7 +6,7 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 25px;
-    background: linear-gradient(#eeeeee, #b9efff);
+    background: linear-gradient(#eeeeee, #b4b4b4);
     background-attachment: fixed;
     font-family: Arial, Helvetica, sans-serif;
     color: #383838;
@@ -186,9 +186,8 @@ button:hover {
     font-weight: normal;
 }
 
-/* CHANGES MADE HERE */
 .today {
-    background: linear-gradient(145deg, #e0fbff, #a9f0f5);
-    border: 2px solid #45b9d2;
-    box-shadow: 0 0 5px rgba(83, 179, 214, 0.4);;
+    background: #cfe2ff;
+    border: 2px solid #5374d6;
+    box-shadow: 0 0 5px rgba(83, 114, 214, 0.4);;
 }
