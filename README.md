@@ -1,5 +1,5 @@
-# Time Planner
-Time Planner is a scheduling tool in you browser that helps you break larger goals into small daily sessions. Users can create goals, choose how many hours they want to dedicate to them, select their working days, and generate a schedule automatically! Scheduled sessions are displayed on a monthly calendar, making it easier to visualize and organize. This project was made using HTML, CSS, and JavaScript, with localStorage being used to save goals between visits.
+# Steadily
+Steadily is a scheduling tool in you browser that helps you break larger goals into small daily sessions. Users can create goals, choose how many hours they want to dedicate to them, select their working days, and generate a schedule automatically! Scheduled sessions are displayed on a monthly calendar, making it easier to visualize and organize. This project was made using HTML, CSS, and JavaScript, with localStorage being used to save goals between visits.
 
 This project was made taking inspiration from Battletown's time calculation system to see when you will earn certain Hackclub prizes. I thought it was really useful, so I created a similar system to use for other Hackclub programs or for other things. 
 
